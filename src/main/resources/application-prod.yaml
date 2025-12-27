@@ -1,0 +1,10 @@
+spring:
+  config:
+    activate:
+      on-profile: prod
+  cors:
+    allowed-origins: "https://tudominio.com"
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: validate

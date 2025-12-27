@@ -1,0 +1,10 @@
+spring:
+  config:
+    activate:
+      on-profile: dev
+  cors:
+    allowed-origins: "http://localhost:4200"
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
